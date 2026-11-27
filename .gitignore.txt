@@ -1,0 +1,14 @@
+# Файлы сборки
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Ll]ogs/
+
+# Файлы пользовательских настроек Visual Studio
+.vs/
+*.user
+*.suo
+
+# Файлы кэша
+*.cache
+*.pdb
